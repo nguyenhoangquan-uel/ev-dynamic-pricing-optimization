@@ -1,0 +1,21 @@
+# Large raw & derived CSV files (GitHub 50-100 MB limit; reproduce via `python run_all.py`)
+paloalto_ev_sessions.csv
+01_raw/paloalto_ev_sessions.csv
+04_output/clean_did_panel_2016_2019.csv
+04_output/clean_2019_l2.csv
+
+# Archives, submission staging, video, and legacy backup
+_archive_old/
+K234131618_NguyenHoangQuan/
+*.zip
+*.mp4
+*.docx
+
+# Local IDE / Python artifacts
+.vs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
