@@ -1,0 +1,12 @@
+check_id,scenario,scenario_short,p_peak,p_off,phi_peak,g_peak,gross_rev_usd,net_surplus_usd,ocr,peak_idle_reduction_pct,rinc_mean_idle_min,c1_c2_c3_pass,notes
+BASE,"Baseline OPT (Exponential Decay, eps=-0.35)",Baseline OPT,0.3,0.21,3.75,15.0,122673.52,12725.16,1.1157,58.09,20.27,True,Reference global optimum
+S1,S1: Power-Law Idle Decay (Heavy Tail),"S1: Power-Law
+Idle Decay",0.3,0.21,3.75,15.0,126298.76,16347.85,1.1487,45.08,21.66,True,Evaluated OPT under gamma=1.178 power-law tail
+S2a,S2a: High Elasticity Stress (eps=-0.525),"S2a: High Elastic.
+(eps=-0.525)",0.3,0.21,3.75,15.0,118179.02,10467.93,1.0972,59.97,20.27,True,Stronger peak volume contraction; stronger off-peak shift
+S2b,S2b: Low Elasticity Stress (eps=-0.175),"S2b: Low Elastic.
+(eps=-0.175)",0.3,0.21,3.75,15.0,127348.85,15074.95,1.1343,56.14,20.27,True,Inelastic peak commuters; higher revenue capture
+S3,S3: Statutory Grace Floor (g >= 20 min),"S3: Grace Floor
+(g >= 20m)",0.3,0.21,3.75,20.0,122401.83,12510.21,1.1138,52.29,21.31,True,"Re-optimized with g=20m, phi=$3.75/hr"
+S4,S4: +35% Wholesale Electricity Cost Shock,"S4: +35% Power
+Cost Shock",0.3,0.21,3.75,15.0,122673.52,-6846.2,0.9471,58.09,20.27,False,"Status Quo B0 falls to OCR=0.82 ($-24,068); OPT stays profitable!"

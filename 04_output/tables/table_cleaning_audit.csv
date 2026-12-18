@@ -1,0 +1,10 @@
+rule_id,description,rows_before,rows_dropped,rows_after,pct_retained
+R1,Drop exact duplicate plug-in event records,259415,17,259398,99.993
+R2,Require valid timestamps and positive total duration,259398,40,259358,99.985
+R3,Filter non-energy/sensor-glitch sessions (0.1 <= kWh <= 120),259358,1831,257527,99.294
+R4,"Remove telemetry-stuck sessions (> 24 hours / 1,440 min)",257527,22,257505,99.991
+R5,Enforce physical bound: Charging Time <= Total Duration (+2m tol),257505,39,257466,99.985
+R6,Restrict to Level 2 AC public charging ports,257466,4530,252936,98.241
+R7,Restrict to the 8 canonical City of Palo Alto municipal sites,252936,52,252884,99.979
+R8,Select pre-COVID quasi-experimental DiD window (2016-2019),252884,68583,184301,72.88
+R9,Extract 2019 pre-COVID baseline cohort for tariff optimization,184301,136921,47380,25.708

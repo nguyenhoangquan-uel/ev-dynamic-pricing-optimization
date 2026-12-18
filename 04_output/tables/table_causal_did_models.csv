@@ -1,0 +1,8 @@
+model,short_label,tau_min,se_min,t_stat,tau_gt30_pp,tau_gt60_pp,n_obs
+M1: Raw 2x2 DiD,M1: Raw 2x2 DiD,-26.5,1.83,-14.45,-11.2,-11.16,184301
+M2: TWFE DiD (Site+YM+Hr FE+kWh),"M2: TWFE DiD
+(Main)",-24.21,1.66,-14.61,-11.19,-10.7,184301
+M3a: Within-User FE (All Repeat Drivers),"M3a: User FE
+(All Repeat)",-6.16,2.12,-2.91,,-5.48,171174
+M3b: Within-User FE (Cross-Site Drivers),"M3b: User FE
+(Cross-Site)",1.01,2.2,0.46,,,36337

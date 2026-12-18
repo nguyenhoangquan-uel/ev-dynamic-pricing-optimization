@@ -1,0 +1,5 @@
+group,period,sessions,pct_paid,pct_overstay_fee,mean_kwh,mean_chg_min,mean_idle_min,p90_idle_min,pct_idle_gt30,pct_idle_gt60
+Control (Rinconada Library),Pre (2016-Jul 2017),8411,0.0,0.0,9.31,123.74,37.24,77.82,21.25,12.35
+Control (Rinconada Library),Post (Aug 2017-2019),5311,99.62,0.0,10.5,128.03,37.14,88.52,20.84,13.67
+Treated (7 Sites),Pre (2016-Jul 2017),69786,0.0,0.0,8.85,126.09,44.32,115.78,27.54,18.03
+Treated (7 Sites),Post (Aug 2017-2019),100793,99.63,9.59,8.64,115.0,17.71,50.25,15.94,8.18

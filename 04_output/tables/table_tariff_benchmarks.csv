@@ -1,0 +1,11 @@
+p_peak,p_off,phi_peak,phi_off,g_peak,include_rinconada,total_kwh,kwh_peak,kwh_off,avg_energy_price,energy_rev_usd,overstay_rev_usd,overnight_overstay_rev_usd,gross_rev_usd,elec_cost_usd,proc_cost_usd,fixed_om_usd,total_opex_usd,net_surplus_usd,ocr,peak_idle_hrs,freed_peak_hrs,peak_idle_reduction_pct,rinc_mean_idle_min,mean_peak_block_before_pct,mean_peak_block_after_pct,welfare_obj_usd,policy,short_name,delta_surplus_vs_b0,delta_rev_vs_b0
+0.23,0.23,2.0,2.0,30.0,False,437444.6,377325.7,60118.9,0.23,100612.25,9740.59,1287.59,110352.83,59822.33,3310.59,50350.0,113482.91,-3130.08,0.9724,10598.2,0.0,0.0,38.1,6.88,6.88,-3130.08,B0: Status Quo 2019,"B0:
+Status Quo",0.0,0.0
+0.23,0.23,2.0,2.0,30.0,True,437704.7,377585.8,60118.9,0.23,100672.07,10212.19,1412.62,110884.27,59860.04,3326.53,50350.0,113536.57,-2652.31,0.9766,10130.8,467.4,4.41,16.9,6.88,6.82,-1951.2,B1: Rinconada Parity Only,"B1:
+Rinc. Parity",477.77,531.44
+0.3,0.23,2.0,2.0,30.0,False,410589.2,348522.6,62066.6,0.2894,118832.11,9236.96,1329.3,128069.07,55811.44,3842.07,50350.0,110003.51,18065.55,1.1642,9792.7,805.5,7.6,38.1,6.88,5.79,19273.76,B2: Pure TOU Energy Only,"B2:
+Pure TOU",21195.63,17716.24
+0.23,0.23,3.75,0.0,15.0,True,441212.2,381093.3,60118.9,0.23,101478.8,5245.71,0.0,106724.5,60368.63,3201.74,50350.0,113920.37,-7195.86,0.9368,4861.0,5737.2,54.13,20.27,6.88,6.08,1410.0,B3: Peak Overstay Redesign Only,"B3:
+Overstay Only",-4065.78,-3628.33
+0.3,0.21,3.75,0.0,15.0,True,412156.1,348081.5,64074.6,0.286,117880.11,4793.41,0.0,122673.52,55918.15,3680.21,50350.0,109948.36,12725.16,1.1157,4442.1,6156.1,58.09,20.27,6.88,5.01,21959.26,OPT: Joint Dynamic TOU + Peak Overstay,"OPT:
+Joint Dynamic",15855.24,12320.69
